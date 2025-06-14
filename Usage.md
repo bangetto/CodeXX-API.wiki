@@ -5,7 +5,9 @@ On this page you'll learn how you can interact with this API.
 ## `GET` /list
 This will return all the configured languages and information about their compilers.
 
-Example response:
+<details>
+<summary>Example response</summary>
+
 ```json
 {
   "timeStamp": 1672440064864,
@@ -42,3 +44,22 @@ Example response:
   ]
 }
 ```
+</details>
+
+
+## `GET` /version
+This will return the API's version and name. This can be used to quickly check the availability of the API.
+
+Example response:
+```json
+{
+  "timeStamp": 1749921537282,
+  "status": 200,
+  "api": "CodeXX",
+  "version": 0.1
+}
+```
+
+
+## `POST` /
+This is the main endpoint of CodeXX, this where you can actually execute code.
