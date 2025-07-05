@@ -22,7 +22,6 @@ On this page you will learn how you can setup this API locally on your computer.
 In this section the different configuration options will be explained
 
 - `version` - This is the version of the configuration file. You should never change it unless you really know what you are doing!
-- `useParallelCodeRunning` - When set to *true* the API will execute the program with different inputs in the same time. Setting it to *false* means that the different inputs will get runned one after another in order.
 - `instructions` - This contains a list of the languages you want to support along other required information about them.
   - `language` - The ID of the language which will be used during compilation and execution.
   - `compileCodeCommand` - The terminal command which will be used along the compilation arguments.
