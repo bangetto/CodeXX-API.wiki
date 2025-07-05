@@ -62,6 +62,9 @@ Example response:
 
 ## `POST` /
 This is the main endpoint of CodeXX, this where you can actually execute code. First let cover the expected inputs.
+<details>
+<summary>Example Payload</summary>
+
 ```json
 {
   "code": "#include<iostream>\nusing namespace std;\nint main() {\n\tint n;\n\tcin>>n;\n\tcout<<n+5;\n}",
@@ -75,3 +78,5 @@ This is the main endpoint of CodeXX, this where you can actually execute code. F
   ]
 }
 ```
+
+</details>
