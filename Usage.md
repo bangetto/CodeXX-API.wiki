@@ -3,7 +3,7 @@ On this page you'll learn how you can interact with this API.
 ***
 
 ## `GET` /list
-This will return all the configured languages and information about their compilers.
+This will return all the configured languages and information about their compilers along the version of the API.
 
 <details>
 <summary>Example response</summary>
@@ -12,6 +12,7 @@ This will return all the configured languages and information about their compil
 {
   "timeStamp": 1672440064864,
   "status": 200,
+  "version" 0.1,
   "supportedLanguages": [
     {
       "language": "java",
@@ -47,19 +48,30 @@ This will return all the configured languages and information about their compil
 </details>
 
 
-## `GET` /version
-This will return the API's version and name. This can be used to quickly check the availability of the API.
+## `GET` /status
+This will return the status-code `200` if the API is up and running.
 
 Example response:
 ```json
 {
   "timeStamp": 1749921537282,
-  "status": 200,
-  "api": "CodeXX",
-  "version": 0.1
+  "status": 200
 }
 ```
 
 
 ## `POST` /
-This is the main endpoint of CodeXX, this where you can actually execute code.
+This is the main endpoint of CodeXX, this where you can actually execute code. First let cover the expected inputs.
+```json
+{
+  "code": "#include<iostream>\nusing namespace std;\nint main() {\n\tint n;\n\tcin>>n;\n\tcout<<n+5;\n}",
+  "language": "cpp",
+  "input": "",
+  "tests": [
+    {
+      "input": "5",
+      "output": "10"
+    }
+  ]
+}
+```
