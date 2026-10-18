@@ -3,8 +3,8 @@ On this page you will learn how you can setup this API locally on your computer.
 ***
 
 ## Requirements
-- NodeJS v12+
-- All the compilers you want to use
+- NodeJS
+- Podman or Docker
 
 ***
 
@@ -14,7 +14,7 @@ On this page you will learn how you can setup this API locally on your computer.
 3. Run `npm install` to install all the necessary packages.
 4. Run `npm run build` which will compile the necessary files
 5. Configure the API
-6. To start up the API run `npm start` 
+6. Start it up by running `npm start` 
 
 
 
